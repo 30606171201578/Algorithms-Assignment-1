@@ -1,0 +1,1 @@
+PASS: all sorting tests; worst case = 6 comparisons/6 shifts; best case = 3 comparisons/0 shifts

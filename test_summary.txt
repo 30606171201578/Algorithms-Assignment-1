@@ -1,0 +1,3 @@
+Correctness tests: PASSED. Both algorithms matched sorted() on all test cases.
+Required counters: worst [4,3,2,1] = 6 comparisons/6 shifts; best [1,2,3,4] = 3 comparisons/0 shifts.
+Benchmark: 30 combinations (10 sizes x 3 input types), median of 3 runs.
